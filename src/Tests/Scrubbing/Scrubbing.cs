@@ -1,12 +1,6 @@
 public class Scrubbing
 {
-    static readonly string path;
-
-    static Scrubbing()
-    {
-        var project = ProjectFiles.ProjectDirectory;
-        path = Path.Combine(project, "Scrubbing");
-    }
+    static readonly string path = ProjectFiles.ProjectDirectory + "Scrubbing";
     // [Test]
     // public void Foo([Matrix] Device device)
     // {
