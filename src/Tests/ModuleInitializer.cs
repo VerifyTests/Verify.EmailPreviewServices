@@ -20,6 +20,7 @@
     [ModuleInitializer]
     public static void InitOther()
     {
+        VerifierSettings.AddExtraSettings(_ => _.OmitTrailingIndentSpace = true);
         VerifierSettings.InitializePlugins();
         VerifierSettings.UseSsimForPng();
     }
